@@ -1,5 +1,12 @@
 # Release notes
 
+## Version 1.0.6
+
+* Converted the project and toolbox metadata to `matlab.toml`
+* Declared GUI Layout Toolbox as a project dependency
+* Updated build automation, CI, and installation instructions
+* Raised the minimum supported MATLAB release to R2025b
+
 ## Version 1.0.5
 
 * Added support for `code font` in release notes

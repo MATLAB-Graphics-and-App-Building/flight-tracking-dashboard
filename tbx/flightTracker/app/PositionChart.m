@@ -132,6 +132,6 @@ function mustHaveZeroOrOneRows( x )
 %MUSTHAVEZEROORONEROWS Validate that the input, x, has zero or one rows.
 
 h = height( x );
-mustBeInRange( h, 0, 1, "inclusive" )
+mustBeBetween( h, 0, 1, "closed" )
 
 end % mustHaveZeroOrOneRows

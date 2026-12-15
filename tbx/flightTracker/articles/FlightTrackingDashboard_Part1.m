@@ -115,13 +115,13 @@ rotate(aircraft, theta, "y")
 
 end
 
-function pitch(aircraft, theta)
+function pitch(aircraft, theta) %#ok<DEFNU>
 
 rotate(aircraft, theta, "x")
 
 end
 
-function yaw(aircraft, theta)
+function yaw(aircraft, theta) %#ok<DEFNU>
 
 rotate(aircraft, theta, "z")
 

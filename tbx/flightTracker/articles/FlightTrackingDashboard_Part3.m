@@ -1,3 +1,4 @@
+%#ok<*TEXTL> % Embedded GIF metadata exceeds the analyzer text limit.
 %[text] %[text:anchor:T_F7E8B9B1] # **Creating a Flight Tracking Dashboard, Part 3: Using Modular Application Development Principles to Assemble the Dashboard**
 %[text] **Foreword**
 %[text] Are you ready to take your app building skills to the next level? This article walks through an advanced workflow for assembling a flight tracking dashboard. While the techniques covered are targeted for experienced MATLAB developers, they offer a powerful foundation for building scalable, professional-grade applications.
