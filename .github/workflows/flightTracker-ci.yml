@@ -83,6 +83,13 @@ jobs:
       uses: matlab-actions/run-command@v3
       with:
         command: |
+            % Download and install GUI Layout Toolbox
+            toolboxFile = websave( "GUI_Layout_Toolbox.mltbx", ...
+            "https://www.mathworks.com/matlabcentral/mlc-downloads/downloads/e5af5a78-4a80-11e4-9553-005056977bd0/2.4.2/packages/mltbx );
+            fileCleanup = onCleanup( @() delete( toolboxFile ) );
+            matlab.addons.install( toolboxFile, true );
+
+            % Extract the latest release notes
             logLines = readlines( "tbx/flightTracker/Changelog.md" );
             startIdx = find( logLines == "## Version " + getenv( "TOOLBOX_VERSION" ) );
             allVersionLines = find( startsWith( logLines, "##" ) );
@@ -98,6 +105,8 @@ jobs:
                 delimiter, tempFile, delimiter );
             system( systemCommand );
             delete( tempFile )
+
+            % Package the toolbox
             openProject( "matlab.toml" );
             buildtool package
 
